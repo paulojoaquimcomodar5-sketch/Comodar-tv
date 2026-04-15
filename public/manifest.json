@@ -1,0 +1,21 @@
+{
+  "name": "COMODAR TV",
+  "short_name": "COMODAR",
+  "description": "App de streaming para canais de Moçambique e desporto ao vivo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050608",
+  "theme_color": "#FFD700",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/moztv/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/moztv/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
